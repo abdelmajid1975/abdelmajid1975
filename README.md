@@ -19,10 +19,11 @@ Independent researcher and developer focusing on **comparative phonetics, semant
 
 ## 🚀 Featured Repositories | المستودعات والمشاريع المنشورة
 
-### 1. [#### 🔗 1. Finnish–Arabic Comparative Lexicon (v7.0)
+#### 🔗 1. [Finnish–Arabic Comparative Lexicon (v7.0)](https://github.com)
 * **Scope:** 995 indexed entries governed by 7 Comparative Phonetic Laws across 15+ semantic domains.
 * **Features:** Interactive learning lab equipped with Dual Text-to-Speech (TTS) (`fi-FI` / `ar-SA`), smart filtering, and an auditory deduction quiz.
 * **Links:** [🌐 Live App](https://github.io) | [📁 Repository](https://github.com)
+
 ](https://github.io)
 * **Scope:** 250 indexed entries governed by **7 Descriptive Phonetic Laws** across 4 proximity tiers and 10 semantic domains.
 * **Features:** Interactive learning lab equipped with **Dual Text-to-Speech (TTS)** (`fi-FI` / `ar-SA`), smart filtering, and an auditory quiz.
